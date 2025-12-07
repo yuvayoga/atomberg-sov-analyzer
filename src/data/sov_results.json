@@ -1,0 +1,105 @@
+{
+  "overview": {
+    "totalResults": 343,
+    "atombergMentions": 102,
+    "competitorMentions": 20,
+    "atombergSoV": 83.6,
+    "lastUpdated": "7/12/2025, 9:21:32 pm"
+  },
+  "platforms": {
+    "google": {
+      "totalResults": 74,
+      "atombergMentions": 20,
+      "sov": 27
+    },
+    "youtube": {
+      "totalResults": 119,
+      "atombergMentions": 46,
+      "sov": 38.7,
+      "engagement": {
+        "atomberg": 426455,
+        "competition": 452485
+      }
+    },
+    "instagram": {
+      "totalResults": 74,
+      "atombergMentions": 20,
+      "sov": 27
+    },
+    "twitter": {
+      "totalResults": 76,
+      "atombergMentions": 16,
+      "sov": 21.1
+    }
+  },
+  "sentiment": {
+    "atomberg": {
+      "positive": 75,
+      "neutral": 21,
+      "negative": 4
+    },
+    "competition": {
+      "positive": 95,
+      "neutral": 5,
+      "negative": 0
+    }
+  },
+  "competitors": [
+    {
+      "name": "Havells",
+      "mentions": 11,
+      "sov": 9,
+      "sentiment": 1
+    },
+    {
+      "name": "Crompton",
+      "mentions": 10,
+      "sov": 8.2,
+      "sentiment": 1
+    },
+    {
+      "name": "Orient",
+      "mentions": 5,
+      "sov": 4.1,
+      "sentiment": 1
+    },
+    {
+      "name": "Usha",
+      "mentions": 4,
+      "sov": 3.3,
+      "sentiment": 1
+    },
+    {
+      "name": "Polycab",
+      "mentions": 0,
+      "sov": 0,
+      "sentiment": 0.5
+    }
+  ],
+  "keyInsights": [
+    {
+      "type": "strength",
+      "title": "Dominant Market Presence",
+      "description": "Atomberg commands 83.6% Share of Voice across platforms, leading the category."
+    },
+    {
+      "type": "opportunity",
+      "title": "YouTube Engagement Gap",
+      "description": "Competitor videos get higher average views (4,52,485) than Atomberg."
+    },
+    {
+      "type": "strength",
+      "title": "Strong Brand Sentiment",
+      "description": "75.5% of mentions are positive, reflecting high customer satisfaction."
+    }
+  ],
+  "recommendations": [
+    {
+      "priority": "medium",
+      "category": "Content Strategy",
+      "action": "Collaborate with high-reach tech influencers",
+      "rationale": "Competitors are leveraging influencer reach better",
+      "impact": "Increase average video views by 50%"
+    }
+  ]
+}
